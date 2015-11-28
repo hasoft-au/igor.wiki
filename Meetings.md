@@ -21,6 +21,7 @@
     -   DM secrets ie. plot notes, encounters
     -   Monster info links/generator
     -   Monster repository for user created monsters
+    -   Encounter and npc tagging
     -   Campaign outline
     -   Campaign tracking system
     -   Quest tracker
