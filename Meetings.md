@@ -34,3 +34,40 @@
 
 -   Research android dev
 -   Start designing interfaces
+
+# Meeting - 4/12/15
+
+## Feature Expansion<a id="sec-1" name="sec-1"></a>
+
+### DM<a id="sec-1-1" name="sec-1-1"></a>
+
+#### RP<a id="sec-1-1-1" name="sec-1-1-1"></a>
+
+-   DM notes
+-   World info
+-   Campaign tracker
+-   Quests
+-   Encounters
+
+#### Combat<a id="sec-1-1-2" name="sec-1-1-2"></a>
+
+-   Initiative order
+-   Round counter
+-   Status symbols
+
+## Database Design<a id="sec-2" name="sec-2"></a>
+
+-   Campaign
+-   Notes
+-   Acts
+    -   Quests
+    -   Encounters
+    -   Characters
+-   Tags
+
+## Sprint 0<a id="sec-3" name="sec-3"></a>
+
+1.  Setup Jenkins
+2.  Design database
+3.  Start UI design
+4.  Implement database in SQLite
